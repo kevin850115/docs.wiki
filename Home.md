@@ -99,6 +99,7 @@ $ /opt/taobao/java/bin/jstack /opt/taobao/java/bin/java core.249271
 
 ``` (文件从小到大排序)
 ll -Shr
+du -sh | sort -n
 ```
 
 ### 线上日志分析
